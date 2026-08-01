@@ -1,0 +1,314 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Hind Siliguri',sans-serif;
+    background:linear-gradient(
+        135deg,
+        #071A35,
+        #0F2D5A
+    );
+    min-height:100vh;
+    padding:30px 15px;
+    color:#fff;
+}
+
+.exam-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.hidden{
+    display:none;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.logo-area{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo-area h1{
+    font-size:38px;
+    color:#FFD54F;
+    margin-bottom:8px;
+}
+
+.logo-area p{
+    color:#ddd;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+.form-group input{
+    background:#fff;
+    color:#222;
+}
+
+.form-group select{
+    background:#fff;
+    color:#222;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:17px;
+    font-weight:700;
+    background:#FFD54F;
+    color:#071A35;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+}
+
+.btn-secondary{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:#ffffff20;
+    color:#fff;
+    cursor:pointer;
+}
+
+.btn-submit{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#00C853;
+    color:white;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+/* =========================
+   EXAM TOP
+========================= */
+
+.exam-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.timer-box,
+.question-count{
+    background:#ffffff15;
+    padding:12px 18px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress-wrap{
+    width:100%;
+    height:10px;
+    background:#ffffff20;
+    border-radius:30px;
+    overflow:hidden;
+    margin-bottom:25px;
+}
+
+#progressBar{
+    width:0%;
+    height:100%;
+    background:#FFD54F;
+    transition:.3s;
+}
+
+/* =========================
+   QUESTION
+========================= */
+
+.question-area{
+    margin-bottom:30px;
+}
+
+#questionText{
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.options-container{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.option{
+    background:#ffffff10;
+    border:2px solid transparent;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.option:hover{
+    border-color:#FFD54F;
+}
+
+.option.selected{
+    background:#FFD54F;
+    color:#071A35;
+    font-weight:700;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navigation-buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+/* =========================
+   RESULT
+========================= */
+
+.result-header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.result-header h2{
+    color:#FFD54F;
+}
+
+.result-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.result-box{
+    background:#ffffff10;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+}
+
+.result-box h3{
+    font-size:32px;
+    color:#FFD54F;
+    margin-bottom:5px;
+}
+
+.review-title{
+    margin-bottom:20px;
+}
+
+.review-item{
+    background:#ffffff10;
+    border-radius:12px;
+    padding:18px;
+    margin-bottom:15px;
+}
+
+.correct{
+    color:#00E676;
+    font-weight:700;
+}
+
+.wrong{
+    color:#FF5252;
+    font-weight:700;
+}
+
+.restart-btn{
+    margin-top:20px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .card{
+        padding:20px;
+    }
+
+    .logo-area h1{
+        font-size:30px;
+    }
+
+    #questionText{
+        font-size:20px;
+    }
+
+    .navigation-buttons{
+        flex-direction:column;
+    }
+
+    .result-grid{
+        grid-template-columns:1fr;
+    }
+
+}
